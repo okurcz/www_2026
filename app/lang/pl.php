@@ -1,0 +1,27 @@
+<?php
+return [
+    'company' => 'Dane firmy',
+    'address' => 'Adres',
+    'nip' => 'NIP',
+    'website' => 'Strona WWW',
+    'phone' => 'Telefon',
+    'email' => 'E-mail',
+    'country' => 'Polska',
+    'skills' => 'Kompetencje',
+    'approach' => 'Podejście',
+    'nav' => 'Nawigacja',
+    'lead' => 'Projektuję, rozwijam i utrzymuję infrastrukturę IT, łącząc zarządzanie technologią z praktyczną inżynierią systemową.',
+    'principles' => 'Stawiam na niezawodność, bezpieczeństwo, łatwość utrzymania i automatyzację. Technologia powinna odpowiadać na rzeczywiste potrzeby biznesowe.',
+    'qualification' => 'Dodatkowe kwalifikacje: uprawnienia elektryczne SEP.',
+    'description' => 'Blindnet Grzegorz Potrząsaj — dane firmy, adres, NIP oraz profil zawodowy IT Lead i kompetencje infrastrukturalne.',
+    'skills_list' => [
+        ['Zarządzanie IT', 'Planowanie infrastruktury, standaryzacja, koordynacja techniczna i utrzymanie usług.'],
+        ['Systemy i wirtualizacja', 'Linux, Debian, Proxmox VE, KVM, LXC.'],
+        ['Sieci i bezpieczeństwo', 'FortiGate, MikroTik, VLAN, routing, IPsec, SD-WAN, TLS.'],
+        ['Wysoka dostępność i bazy danych', 'HAProxy, MySQL, MariaDB, Percona XtraDB Cluster, PostgreSQL, Patroni, etcd.'],
+        ['Kontenery i hosting', 'Docker, Kubernetes, K3s, MicroK8s, Traefik, Apache, PHP-FPM, Cloudflare.'],
+        ['Storage i backup', 'ZFS, NAS, NVMe, Proxmox Backup Server, LTO, odtwarzanie danych.'],
+        ['Automatyzacja', 'Bash, Ansible, Git, Forgejo, rozwój procesów CI/CD.'],
+        ['Monitoring i operacje', 'Zabbix, Percona Monitoring and Management, diagnostyka i utrzymanie usług.'],
+    ],
+];

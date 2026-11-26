@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blindnet.pl/sitemap.xml
