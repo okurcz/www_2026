@@ -24,4 +24,30 @@ return [
         ['Automation', 'Bash, Ansible, Git, Forgejo, CI/CD workflow development.'],
         ['Monitoring & operations', 'Zabbix, Percona Monitoring and Management, troubleshooting and service operations.'],
     ],
+  'practical_title' => 'Practical & Engineering Skills',
+
+'practical_intro' => 'My technical interests extend beyond information technology.',
+
+'practical_skills' => [
+    [
+        'title' => 'Electrical Engineering',
+        'description' => 'Electrical installations, diagnostics and electrical qualifications.',
+    ],
+    [
+        'title' => 'Timber-frame Construction',
+        'description' => 'Timber structures, woodworking and hands-on construction.',
+    ],
+    [
+        'title' => 'Workshop Skills',
+        'description' => 'Woodworking, power tools and assembly techniques.',
+    ],
+    [
+        'title' => 'Mechanical Skills',
+        'description' => 'Mechanical diagnostics, maintenance and repairs.',
+    ],
+    [
+        'title' => 'Technical Planning',
+        'description' => 'Material selection, structural analysis and cost optimisation.',
+    ],
+],
 ];
