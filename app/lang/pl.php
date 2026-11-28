@@ -37,7 +37,7 @@ return [
     [
         'title' => 'Systemy zasilania offgrid',
         'description' => 'Instalacje paneli PV, rozdzielnie i zabezpieczenia pradu stałego, kontrolery ładowania, banki energii, przetwornice DC/AC. Systemy oparte o rozwiązani marki Victron', 
-    ]
+    ],
     [
         'title' => 'Monitoring wizyjny CCTV',
         'description' => 'Instalacje monitorngu oparte o przewodowe kamery IP, rejestratory NVR oparte na Frigate',
