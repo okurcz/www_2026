@@ -68,6 +68,22 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
 <?php endforeach; ?>
 </div>
 </section>
+  <section id="practical-skills">
+    <h2><?= e($t['practical_title']) ?></h2>
+    <p><?= e($t['practical_intro']) ?></p>
+
+    <div class="grid">
+        <?php foreach ($t['practical_skills'] as $i => $skill): ?>
+            <article>
+                <span class="num" aria-hidden="true">
+                    <?= sprintf('%02d', $i + 1) ?>
+                </span>
+                <h3><?= e($skill['title']) ?></h3>
+                <p><?= e($skill['description']) ?></p>
+            </article>
+        <?php endforeach; ?>
+    </div>
+</section>
 <section><h2><?= e($t['approach']) ?></h2><p><?= e($t['principles']) ?></p><p><?= e($t['qualification']) ?></p></section>
 </main>
 <footer><?= e($c['name']) ?> · IT Infrastructure &amp; Operations</footer>
