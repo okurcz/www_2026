@@ -19,7 +19,7 @@ return [
         ['Zarządzanie IT', 'Planowanie i budowanie infrastruktury, koordynacja techniczna i utrzymanie usług.'],
         ['Systemy i wirtualizacja', 'Linux, Debian, Ubuntu, Proxmox VE, KVM, LXC i rozwiązania HA dla nich'],
         ['Sieci', 'MikroTik, FortiGate, ExtremeNetworks, Unifi, VLAN, VPN, routing, SD-WAN, Wireguard, IPoE'],
-        ['Sieci rozległe', 'Projekturje, buduje, utrzymuje wieloodziałowe sieci firmowe połączone SD-WAN lub rozwiązaniami tradycyjnymi, zapewniam odpowiedni przepływ danych z segmentacją']
+        ['Sieci rozległe', 'Projekturje, buduje, utrzymuje wieloodziałowe sieci firmowe połączone SD-WAN lub rozwiązaniami tradycyjnymi, zapewniam odpowiedni przepływ danych z segmentacją'],
         ['Bazy danych','Budowa i zarządzanie: MySQL(MariaDB Percona), PostgreSQL, oraz rozwiąznai klastrowe dla nich: Galera, Percona XtraDB Cluster, Patroni'],
         ['Kontenery i hosting', 'HAProxy, Docker, Kubernetes (podstawy), K3s, MicroK8s, Apache, PHP-FPM, NGinx, rozwiązania Cloudflare.'],
         ['Storage i backup', 'Ceph, ZFS, SMB, iSCSI, TrueNAS, Proxmox Backup Server, LTO, skrypty własne.'],
