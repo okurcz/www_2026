@@ -127,10 +127,10 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
           <?=e ($t[ 'skills']) ?>
         </h2>
         <div class="grid">
-          <?php foreach ($t[ 'skills_list'] as $i=>[$title, $description]): ?>
+        <?php foreach ($t[ 'skills_list'] as $i=>[$title, $description]): ?>
           <article>
             <span class="num" aria-hidden="true">
-              <?=s printf( '%02d', $i + 1) ?>
+              <?=sprintf( '%02d', $i + 1) ?>
             </span>
             <h3>
               <?=e ($title) ?>
@@ -139,7 +139,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
               <?=e ($description) ?>
             </p>
           </article>
-          <?php endforeach; ?>
+        <?php endforeach; ?>
         </div>
       </section>
       <section id="practical-skills">
