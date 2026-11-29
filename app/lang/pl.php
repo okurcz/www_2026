@@ -7,22 +7,25 @@ return [
     'phone' => 'Telefon',
     'email' => 'E-mail',
     'country' => 'Polska',
-    'skills' => 'Kompetencje',
+    'skills' => 'Kompetencje IT',
+    'practical-skills' => 'Nie tylko IT'
     'approach' => 'Podejście',
     'nav' => 'Nawigacja',
     'lead' => 'Projektuję, rozwijam i utrzymuję infrastrukturę IT, łącząc zarządzanie technologią z praktyczną inżynierią systemową.',
     'principles' => 'Stawiam na niezawodność, bezpieczeństwo, łatwość utrzymania i automatyzację. Technologia powinna odpowiadać na rzeczywiste potrzeby biznesowe.',
-    'qualification' => 'Dodatkowe kwalifikacje: uprawnienia elektryczne SEP.',
+    'qualification' => 'Dostarczam sprzęt i oprogramowanie IT.',
     'description' => 'Blindnet Grzegorz Potrząsaj — dane firmy, adres, NIP oraz profil zawodowy IT Lead i kompetencje infrastrukturalne.',
     'skills_list' => [
-        ['Zarządzanie IT', 'Planowanie infrastruktury, standaryzacja, koordynacja techniczna i utrzymanie usług.'],
-        ['Systemy i wirtualizacja', 'Linux, Debian, Proxmox VE, KVM, LXC.'],
-        ['Sieci i bezpieczeństwo', 'MikroTik,FortiGate, VLAN, VPN, routing, IPsec, SD-WAN, TLS.'],
-        ['Wysoka dostępność i bazy danych', 'HAProxy, MySQL, MariaDB, Percona XtraDB Cluster, PostgreSQL, Patroni, etcd.'],
-        ['Kontenery i hosting', 'Docker, Kubernetes, K3s, MicroK8s, Traefik, Apache, PHP-FPM, Cloudflare.'],
-        ['Storage i backup', 'ZFS, NAS, NVMe, Proxmox Backup Server, LTO, odtwarzanie danych.'],
-        ['Automatyzacja', 'Bash, Ansible, Git, Forgejo, rozwój procesów CI/CD.'],
-        ['Monitoring i operacje', 'Zabbix, Percona Monitoring and Management, diagnostyka i utrzymanie usług.'],
+        ['Zarządzanie IT', 'Planowanie i budowanie infrastruktury, koordynacja techniczna i utrzymanie usług.'],
+        ['Systemy i wirtualizacja', 'Linux, Debian, Ubuntu, Proxmox VE, KVM, LXC i rozwiązania HA dla nich'],
+        ['Sieci', 'MikroTik, FortiGate, ExtremeNetworks, Unifi, VLAN, VPN, routing, SD-WAN, Wireguard, IPoE'],
+        ['Sieci rozległe', 'Projekturje, buduje, utrzymuje wieloodziałowe sieci firmowe połączone SD-WAN lub rozwiązaniami tradycyjnymi, zapewniam odpowiedni przepływ danych z segmentacją']
+        ['Bazy danych','Budowa i zarządzanie: MySQL(MariaDB Percona), PostgreSQL, oraz rozwiąznai klastrowe dla nich: Galera, Percona XtraDB Cluster, Patroni'],
+        ['Kontenery i hosting', 'HAProxy, Docker, Kubernetes (podstawy), K3s, MicroK8s, Apache, PHP-FPM, NGinx, rozwiązania Cloudflare.'],
+        ['Storage i backup', 'Ceph, ZFS, SMB, iSCSI, TrueNAS, Proxmox Backup Server, LTO, skrypty własne.'],
+        ['Automatyzacja i kontrola wersji', 'Ansible, Git, Forgejo, etckeeper, skrypty własne'],
+        ['CCTV i monitoring wizyjny','Projekt, konfiguracja i utrzymanie oparte o kamery IP POE. Separacja od sieci firmowej, Frigate, Dahua, Reolink nie wspieram aplikacji mobinych i rozwiązań wifi',]
+        ['Monitoring', 'Zabbix, MQTT, podstawy Grafana, Uptime Kuma'],
     ],
     'practical_title' => 'Kompetencje pozainformatyczne',
 
@@ -36,7 +39,7 @@ return [
     ],
     [
         'title' => 'Systemy zasilania offgrid',
-        'description' => 'Instalacje paneli PV, rozdzielnie i zabezpieczenia pradu stałego, kontrolery ładowania, banki energii, przetwornice DC/AC. Systemy oparte o rozwiązani marki Victron', 
+        'description' => 'Instalacje paneli PV, rozdzielnie i zabezpieczenia prądu stałego, kontrolery ładowania, banki energii, instalacja przetwornic DC/AC. Systemy oparte o rozwiązani marki Victron', 
     ],
     [
         'title' => 'Monitoring wizyjny CCTV',
@@ -44,7 +47,7 @@ return [
     ],
     [
         'title' => 'Budownictwo drewniane',
-        'description' => 'Proste konstrukcje drewniane oparte o tradycyjną stolarkę wspomaganą nowoczesnymi narzędziami',
+        'description' => 'Proste konstrukcje drewniane oparte o tradycyjną stolarkę wspomaganą nowoczesnymi narzędziami. Wiaty PV, pomieszczenia gospodarcz. ',
     ],
     [
         'title' => 'Prace stolarskie',
