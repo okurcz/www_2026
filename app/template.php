@@ -42,16 +42,16 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
       <a class="mono" href="<?= $lang === 'pl' ? '/' : '/en/' ?>">BLINDNET / IT</a>
       <nav aria-label="<?= e($t['nav']) ?>">
         <a href="#company">
-          <?=e ($t[ 'company']) ?>
+          <?=e ($t['company']) ?>
         </a>
         <a href="#skills">
-          <?=e ($t[ 'skills']) ?>
+          <?=e ($t['skills']) ?>
         </a>
         <a href="#practical-skills">
-          <?=e ($t[ 'practical-skills']) ?>
+          <?=e ($t['practical-skills']) ?>
         </a> 
-        <a href="/" lang="pl" hreflang="pl" <?=$ lang==='pl' ? ' aria-current="page"' : '' ?>>PL</a>
-        <a href="/en/" lang="en" hreflang="en" <?=$ lang==='en' ? ' aria-current="page"' : '' ?>>EN</a>
+        <a href="/" lang="pl" hreflang="pl" <?=$ lang==='pl' ?> ' aria-current="page"' : '' >PL</a>
+        <a href="/en/" lang="en" hreflang="en" <?=$ lang==='en' ?? ' aria-current="page"' : '' >EN</a>
       </nav>
     </header>
     <main>
