@@ -8,7 +8,7 @@ return [
     'email' => 'E-mail',
     'country' => 'Polska',
     'skills' => 'Kompetencje IT',
-    'practical-skills' => 'Nie tylko IT'
+    'practical-skills' => 'Inne',
     'approach' => 'Podejście',
     'nav' => 'Nawigacja',
     'lead' => 'Projektuję, rozwijam i utrzymuję infrastrukturę IT, łącząc zarządzanie technologią z praktyczną inżynierią systemową.',
