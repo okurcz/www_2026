@@ -24,7 +24,7 @@ return [
         ['Kontenery i hosting', 'HAProxy, Docker, Kubernetes (podstawy), K3s, MicroK8s, Apache, PHP-FPM, NGinx, rozwiązania Cloudflare.'],
         ['Storage i backup', 'Ceph, ZFS, SMB, iSCSI, TrueNAS, Proxmox Backup Server, LTO, skrypty własne.'],
         ['Automatyzacja i kontrola wersji', 'Ansible, Git, Forgejo, etckeeper, skrypty własne'],
-        ['CCTV i monitoring wizyjny','Projekt, konfiguracja i utrzymanie oparte o kamery IP POE. Separacja od sieci firmowej, Frigate, Dahua, Reolink nie wspieram aplikacji mobinych i rozwiązań wifi',]
+        ['CCTV i monitoring wizyjny','Projekt, konfiguracja i utrzymanie oparte o kamery IP POE. Separacja od sieci firmowej, Frigate, Dahua, Reolink nie wspieram aplikacji mobinych i rozwiązań wifi'],
         ['Monitoring', 'Zabbix, MQTT, podstawy Grafana, Uptime Kuma'],
     ],
     'practical_title' => 'Kompetencje pozainformatyczne',
