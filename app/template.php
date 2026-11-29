@@ -153,7 +153,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
           <?php foreach ($t[ 'practical_skills'] as $i=>$skill): ?>
           <article>
             <span class="num" aria-hidden="true">
-              <?=s printf( '%02d', $i + 1) ?>
+              <?=sprintf( '%02d', $i + 1) ?>
             </span>
             <h3>
               <?=e ($skill[ 'title']) ?>
