@@ -52,67 +52,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
       </nav>
     </header>
     <main>
-      <section class="company" id="company" aria-labelledby="company-title">
-        <div class="eyebrow">
-          <?=e ($t[ 'company']) ?>
-        </div>
-        <h1 id="company-title">
-          <?=e ($c[ 'name']) ?>
-        </h1>
-        <dl class="company-data">
-          <div>
-            <dt>
-              <?=e ($t[ 'nip']) ?>
-            </dt>
-            <dd>
-              <?=e ($c[ 'nip']) ?>
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <?=e ($t[ 'address']) ?>
-            </dt>
-            <dd>
-              <?=e ($c[ 'street']) ?>
-                <br>
-                <?=e ($c[ 'zip'] . ' ' . $c[ 'city']) ?>
-                  <br>
-                  <?=e ($t[ 'country']) ?>
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <?=e ($t[ 'website']) ?>
-            </dt>
-            <dd>
-              <a href="<?= e($base) ?>">
-                <?=e (parse_url($base, PHP_URL_HOST)) ?>
-              </a>
-            </dd>
-          </div>
-          <?php foreach ([ 'regon', 'email', 'phone'] as $key): ?>
-          <?php if ($c[$key] !=='' ): ?>
-          <div>
-            <dt>
-              <?=e ($t[$key] ?? 'REGON') ?>
-            </dt>
-            <dd>
-              <?php if ($key==='email' ): ?>
-              <a href="mailto:<?= e($c[$key]) ?>">
-                <?=e ($c[$key]) ?>
-              </a>
-              <?php elseif ($key==='phone' ): ?>
-              <a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $c[$key])) ?>">
-                <?=e ($c[$key]) ?>
-              </a>
-              <?php else: ?>
-              <?=e ($c[$key]) ?>
-                <?php endif; ?>
-            </dd>
-          </div>
-          <?php endif; endforeach; ?>
-        </dl>
-      </section>
+      
       <div class="hero">
         <span class="eyebrow">INFRASTRUCTURE / OPERATIONS </span>
         <h2 class="profile-name">
@@ -191,6 +131,67 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
                 </article>
             <?php endforeach; ?>
         </div>
+      </section>
+      <section class="company" id="company" aria-labelledby="company-title">
+        <div class="eyebrow">
+          <?=e ($t[ 'company']) ?>
+        </div>
+        <h1 id="company-title">
+          <?=e ($c[ 'name']) ?>
+        </h1>
+        <dl class="company-data">
+          <div>
+            <dt>
+              <?=e ($t[ 'nip']) ?>
+            </dt>
+            <dd>
+              <?=e ($c[ 'nip']) ?>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <?=e ($t[ 'address']) ?>
+            </dt>
+            <dd>
+              <?=e ($c[ 'street']) ?>
+                <br>
+                <?=e ($c[ 'zip'] . ' ' . $c[ 'city']) ?>
+                  <br>
+                  <?=e ($t[ 'country']) ?>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <?=e ($t[ 'website']) ?>
+            </dt>
+            <dd>
+              <a href="<?= e($base) ?>">
+                <?=e (parse_url($base, PHP_URL_HOST)) ?>
+              </a>
+            </dd>
+          </div>
+          <?php foreach ([ 'regon', 'email', 'phone'] as $key): ?>
+          <?php if ($c[$key] !=='' ): ?>
+          <div>
+            <dt>
+              <?=e ($t[$key] ?? 'REGON') ?>
+            </dt>
+            <dd>
+              <?php if ($key==='email' ): ?>
+              <a href="mailto:<?= e($c[$key]) ?>">
+                <?=e ($c[$key]) ?>
+              </a>
+              <?php elseif ($key==='phone' ): ?>
+              <a href="tel:<?= e(preg_replace('/[^0-9+]/', '', $c[$key])) ?>">
+                <?=e ($c[$key]) ?>
+              </a>
+              <?php else: ?>
+              <?=e ($c[$key]) ?>
+                <?php endif; ?>
+            </dd>
+          </div>
+          <?php endif; endforeach; ?>
+        </dl>
       </section>
       
     </main>
