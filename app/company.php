@@ -7,7 +7,7 @@ return [
     'city' => 'Żywiec',
     'nip' => 'PL5711661425',
     'regon' => '146552893',
-    'email' => 'grzegorz[ do t]potrzasaj [a__)]Blinnet.pl',
+    'email' => 'grzegorz[dot]potrzasaj[at]blindnet.pl',
     'phone' => '',
     'url' => 'https://blindnet.pl',
     'country' => 'PL',
