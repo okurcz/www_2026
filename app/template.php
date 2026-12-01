@@ -114,7 +114,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
         </dl>
       </section>
       <div class="hero">
-        <span class="eyebrow">INFRASTRUCTURE / SYSTEMS </span>
+        <span class="eyebrow">INFRASTRUCTURE / OPERATIONS </span>
         <h2 class="profile-name">
           <?=e ($c[ 'owner']) ?>
         </h2>
