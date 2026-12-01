@@ -114,15 +114,26 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
         </dl>
       </section>
       <div class="hero">
-        <span class="eyebrow">INFRASTRUCTURE / SYSTEMS / SECURITY</span>
+        <span class="eyebrow">INFRASTRUCTURE / SYSTEMS </span>
         <h2 class="profile-name">
           <?=e ($c[ 'owner']) ?>
         </h2>
-        <p class="role">IT Lead &amp; Infrastructure Engineer</p>
+        <!-- <p class="role">IT Lead &amp; Infrastructure Engineer</p> -->
         <p class="lead">
           <?=e ($t[ 'lead']) ?>
         </p>
       </div>
+            <section>
+        <h2>
+          <?=e ($t[ 'approach']) ?>
+        </h2>
+        <p>
+          <?=e ($t[ 'principles']) ?>
+        </p>
+        <p>
+          <?=e ($t[ 'qualification']) ?>
+        </p>
+      </section>
       <section id="skills">
         <h2>
           <?=e ($t[ 'skills']) ?>
@@ -166,17 +177,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
           <?php endforeach; ?>
         </div>
       </section>
-      <section>
-        <h2>
-          <?=e ($t[ 'approach']) ?>
-        </h2>
-        <p>
-          <?=e ($t[ 'principles']) ?>
-        </p>
-        <p>
-          <?=e ($t[ 'qualification']) ?>
-        </p>
-      </section>
+
       <section id="supply">
         <h2><?= e($t['supply_title']) ?></h2>
         <p><?= e($t['supply_intro']) ?></p>
