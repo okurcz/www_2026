@@ -13,7 +13,7 @@ return [
     'nav' => 'Nawigacja',
     'lead' => 'Projektuję, rozwijam i utrzymuję infrastrukturę IT, łącząc zarządzanie z praktyczną inżynierią systemową.',
     'principles' => 'Stawiam na niezawodność, łatwość utrzymania i automatyzację zachowująć stosowny poziom bezpieczeństwa. Technologia powinna odpowiadać na rzeczywiste potrzeby biznesowe.',
-    'qualification' => 'Dostarczam sprzęt i oprogramowanie IT.',
+    'qualification' => 'Dobrze radzę sobie z sprzętem, pracami w terenie także na (umiarkowanych) wysokościach. Napiszę kod oraz ustawię systemy bez polegania na AI',
     'description' => 'Blindnet Grzegorz Potrząsaj — dane firmy, adres, NIP oraz profil zawodowy i kompetencje.',
     'skills_list' => [
         ['Zarządzanie IT', 'Planowanie i budowanie infrastruktury, koordynacja techniczna i utrzymanie usług.'],
