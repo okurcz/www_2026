@@ -130,7 +130,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
         <p>
           <?=e ($t[ 'principles']) ?>
         </p>
-        <!-- <p><?=e ($t[ 'qualification']) ?></p> -->
+        <p><?=e ($t[ 'qualification']) ?></p> 
       </section>
       <section id="skills">
         <h2>
