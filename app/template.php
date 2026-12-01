@@ -3,10 +3,6 @@ declare(strict_types=1);
 if (!in_array($lang ?? '', ['pl', 'en'], true)) { http_response_code(404); exit; }
 $c = require __DIR__ . '/company.php';
 $t = require __DIR__ . '/lang/' . $lang . '.php';
-
-require_once __DIR__ . '/counter.php';
-$visits = countVisit();
-
 function e(string $s): string { return htmlspecialchars($s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 $base = rtrim($c['url'], '/');
 $urls = ['pl' => $base . '/', 'en' => $base . '/en/'];
@@ -201,11 +197,6 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
     </main>
     <footer>
       <?=e ($c[ 'name']) ?>· IT Infrastructure &amp; Operations</footer>
-    <?php if ($visits !== null): ?>
-    <span class="counter">
-        <?= number_format($visits, 0, ',', ' ') ?>
-    </span>
-<?php endif; ?>
   </div>
 </body>
 
