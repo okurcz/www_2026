@@ -176,6 +176,23 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
           <?=e ($t[ 'qualification']) ?>
         </p>
       </section>
+      <section id="supply">
+        <h2><?= e($t['supply_title']) ?></h2>
+        <p><?= e($t['supply_intro']) ?></p>
+    
+        <div class="grid">
+            <?php foreach ($t['supply_list'] as $i => [$title, $description]): ?>
+                <article>
+                    <span class="num" aria-hidden="true">
+                        <?= sprintf('%02d', $i + 1) ?>
+                    </span>
+                    <h3><?= e($title) ?></h3>
+                    <p><?= e($description) ?></p>
+                </article>
+            <?php endforeach; ?>
+        </div>
+      </section>
+      
     </main>
     <footer>
       <?=e ($c[ 'name']) ?>· IT Infrastructure &amp; Operations</footer>
