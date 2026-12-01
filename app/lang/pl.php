@@ -55,4 +55,61 @@ return [
     ],
 
 ],
+'supply_title' => 'Dostawy sprzętu i oprogramowania',
+
+'supply_intro' => 'Kilkunastoletnia współpraca z dystrybutorami umożliwia realizację dostaw sprzętu, oprogramowania i specjalistycznych rozwiązań infrastrukturalnych w konkurencyjnych cenach i szybkich terminach z oficjalnej dystrybucji.',
+
+'supply_list' => [
+    [
+        'Apple',
+        'komputery mac, macbook, oraz użądzenia mobilne iPhone iPad z oficjalnej, polskiej dystrybucji'
+    ],
+    [
+        'Lenovo',
+        'Thinkpad - niezawodne notebooki biznesowe'
+    ],
+    [
+        'Dell',
+        'Trwałe monitory i peryferia. Także stacje robocze, notebooki, serwery i sprzęt sieciowy.'
+    ],
+    [
+        'MikroTik',
+        'Zaawansowane urządzenia sieciowe w rosądnych pieniądzach od Łotewskiego producenta. Bardzo je sobie cenie z uwagi na możliwości'
+    ],
+    [
+        'Ubiquiti',
+        'Bardzo solidne i stabilne rowiązania sieci bezprzewodowych'
+    ],
+    [
+        'Extreme Networks',
+        'Zaawansowane urządzenia sieciowe zarządzane z chmury.'
+    ],
+    [
+        'Fortinet',
+        'UTM i kompleksowa ochrona sieci.'
+    ],
+    [
+        'Supermicro',
+        'Elastyczene platformy serwerowe.'
+    ],
+    [
+        'Schneider Electric / APC',
+        'Świetne i niezawodne UPS a aparaty modulowe powinny się znaleźć w Twojej rodzielni elektrycznej.'
+    ],
+    [
+        'Microsoft',
+        'Licencje CSP (Microsoft365), wieczyste (Perpetual Software), BOX, ESD oraz OEM z sprzętem'
+    ],
+    [
+        'ESET',
+        'Sprawdzony system ochrony antywirusowej - rozwiązania dla firm'
+    ],
+    [
+        'Adobe',
+        'Subskrybcje roczne na najsłynniejsze oprogramowanie dla creatywnych'
+    ],
+   
+   
+
+],
 ];
