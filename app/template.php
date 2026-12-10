@@ -43,10 +43,12 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
       <nav aria-label="<?= e($t['nav']) ?>">
         <a href="#company">
           <?=e ($t['company']) ?>
-        </a>
-        <a href="#skills"><?=e ($t['skills']) ?></a>
+        </a>| 
+        <?=e ($t['skills']) ?> :
+        <a href="#skills">IT</a>
         <a href="#practical-skills"><?=e ($t['practical-skills']) ?></a> 
-        <a href="#supply"><?=e ($t['supply_title']) ?></a> 
+        <a href="#supply"><?=e ($t['supply_title']) ?></a> |
+        <a href="#contact"><?=e ($t['contact']) ?></a> |
         <a href="/" lang="pl" hreflang="pl"<?= $lang === 'pl' ? ' aria-current="page"' : '' ?>>PL</a>
         <a href="/en/" lang="en" hreflang="en"<?= $lang === 'en' ? ' aria-current="page"' : '' ?>>EN</a>
       </nav>
