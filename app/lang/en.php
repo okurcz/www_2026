@@ -11,6 +11,7 @@ return [
     'practical-skills' => 'Other skills',
     'approach' => 'Approach',
     'nav' => 'Navigation',
+    'contact' => 'Links & contact',
     'lead' => 'I design, develop and maintain IT infrastructure, combining technology management with hands-on systems engineering.',
     'principles' => 'I focus on reliability, security, ease of maintenance and automation. Technology should meet real business needs.',
     'qualification' => 'I supply IT hardware and software.',
