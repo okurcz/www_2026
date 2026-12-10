@@ -7,7 +7,7 @@ return [
     'phone' => 'Phone',
     'email' => 'Email',
     'country' => 'Poland',
-    'skills' => 'IT skills',
+    'skills' => 'Skills',
     'practical-skills' => 'Other skills',
     'approach' => 'Approach',
     'nav' => 'Navigation',
