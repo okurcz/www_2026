@@ -24,7 +24,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
   <meta name="color-scheme" content="light dark">
   <title>
     <?=e ($c[ 'name']) ?>|
-      <?=e ($t[ 'company']) ?>| IT Lead</title>
+      <?=e ($t[ 'company']) ?>| IT Guy</title>
   <meta name="description" content="<?= e($t['description']) ?>">
   <link rel="canonical" href="<?= e($urls[$lang]) ?>">
   <link rel="alternate" hreflang="pl" href="<?= e($urls['pl']) ?>">
@@ -44,7 +44,7 @@ header("Content-Security-Policy: default-src 'none'; style-src 'self'; img-src '
         <a href="#company">
           <?=e ($t['company']) ?>
         </a>| 
-        <?=e ($t['skills']) ?> :
+        <a href="#skills"> <?=e ($t['skills']) ?> :</a>
         <a href="#skills">IT</a>
         <a href="#practical-skills"><?=e ($t['practical-skills']) ?></a> 
         <a href="#supply"><?=e ($t['supply_title']) ?></a> |
