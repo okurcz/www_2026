@@ -8,7 +8,7 @@ return [
     'phone' => 'Telefon',
     'email' => 'E-mail',
     'country' => 'Polska',
-    'skills' => 'Kompetencje IT',
+    'skills' => 'Kompetencje',
     'practical-skills' => 'Inne',
     'approach' => 'Podejście',
     'nav' => 'Nawigacja',
