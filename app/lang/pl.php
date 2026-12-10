@@ -12,6 +12,8 @@ return [
     'practical-skills' => 'Inne',
     'approach' => 'Podejście',
     'nav' => 'Nawigacja',
+    'contact' => 'Linki i kontakt',
+  
 
     'lead' => 'Projektuję, rozwijam i utrzymuję infrastrukturę IT, łącząc zarządzanie z praktyczną inżynierią systemową.',
 
